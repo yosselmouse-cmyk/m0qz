@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "m0qz_visuals",
+  "version": "${version}",
+  "name": "M0QZ Visuals",
+  "description": "Szkielet portu M0QZ Visuals pod Minecraft 1.21.4 (Fabric).",
+  "authors": [
+    "M0QZ"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.m0qzvisuals.M0qzVisualsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

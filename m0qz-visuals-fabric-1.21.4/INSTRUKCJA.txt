@@ -1,0 +1,20 @@
+M0QZ Visuals - Projekt moda Fabric pod Minecraft 1.21.4
+======================================================
+
+Ten projekt jest gotowym szkieletem moda w Javie pod Minecraft 1.21.4 (Fabric).
+Originalne pliki z M0QZ-VISUALS-komputer.zip (HTML/JS) nie mogą zostać
+bezpośrednio załadowane przez Minecrafta, więc tutaj masz działającą bazę moda:
+- prosty overlay HUD (nazwa + FPS),
+- skrót klawiszowy Right Shift do włączania/wyłączania HUD-u,
+- tłumaczenia PL/EN.
+
+Jak zbudować plik .jar:
+1. Zainstaluj JDK 21 (Java 21).
+2. Rozpakuj ten folder.
+3. Otwórz terminal/wiersz poleceń w tym folderze.
+4. Jeśli masz zainstalowanego Gradle, uruchom:
+   gradle build
+   (Alternatywnie otwórz folder w IntelliJ IDEA — IDE samo pobierze Gradle i zależności.)
+5. Gotowy plik .jar znajdziesz w folderze:
+   build/libs/m0qz-visuals-0.1.0.jar
+6. Skopiuj go razem z Fabric API do folderu .minecraft/mods (profil Fabric 1.21.4).
